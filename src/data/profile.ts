@@ -8,7 +8,8 @@ export const profile = {
   firstName: "Ray Ern",
   tagline: "Computer Science graduate · The University of Melbourne",
   email: "rayern@gmail.com",
-  phone: "+61 434 858 615",
+  phone: "+60 12-723 7554",
+  whatsapp: "+61 434 858 615",
   resume: "/images/RayErnYap_Resume2026.pdf",
 };
 

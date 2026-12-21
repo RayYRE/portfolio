@@ -27,18 +27,13 @@ const pages: Conversation[] = [
     answer: () => (
       <>
         <p>
-          Hello! I'm {profile.firstName}, a recent Computer Science graduate from the University of Melbourne with a
-          passion for software development and problem solving.
+          Hello! I'm {profile.firstName}, a recent Computer Science graduate from the University of Melbourne with a passion for software development and problem solving.
         </p>
         <p>
-          I'm particularly interested in backend development: building APIs and understanding how the
-          different parts of a system work together. Through university and personal projects I've gained hands-on
-          experience with JavaScript, Node.js, Express, databases and API integrations.
+          Through university and personal projects, I've gained experience building software applications, working with technologies such as JavaScript, Node.js, React, databases and API integrations. I'm interested in understanding how different parts of a system come together, from designing application logic and building APIs to developing user-facing features.
         </p>
         <p>
-          I enjoy taking ideas from concept to working solution, whether that's collaborating with a team on a web
-          application or building tools on my own to solve practical problems. I'm always keen to learn new
-          technologies and improve the way I build software.
+          I enjoy taking ideas from concept to working solutions, whether that's collaborating with a team on a web application or independently building tools to solve practical problems. I'm always keen to explore new technologies, take on challenges and continuously improve my skills as a developer.
         </p>
         <p>
           I'm currently looking for opportunities to grow as a software developer, contribute to meaningful projects
@@ -85,7 +80,25 @@ const pages: Conversation[] = [
               {profile.email}
             </a>
           </li>
-          <li>Phone / WhatsApp: {profile.phone} (Australia)</li>
+          <li>
+            Phone:{" "}
+            <a href={`tel:${profile.phone.replace(/[^+\d]/g, "")}`} className={linkClass}>
+              {profile.phone}
+            </a>{" "}
+            (Malaysia)
+          </li>
+          <li>
+            WhatsApp:{" "}
+            <a
+              href={`https://wa.me/${profile.whatsapp.replace(/\D/g, "")}`}
+              target="_blank"
+              rel="noreferrer"
+              className={linkClass}
+            >
+              {profile.whatsapp}
+            </a>{" "}
+            (Australia)
+          </li>
         </ul>
         <div className="flex flex-wrap gap-2 font-sans text-sm">
           <a
