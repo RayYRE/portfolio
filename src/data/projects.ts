@@ -20,21 +20,21 @@ export type Project = {
 // Add a project by adding an entry here — it shows up in the sidebar, the project list and its own chat page.
 export const projects: Project[] = [
   {
-    slug: "careless-tools",
-    title: "Careless Tools DVI",
+    slug: "webtool",
+    title: "Webtool for Deep Vein Idle",
     award: "Calculation tool for game Deep Vein Idle",
     summary:
       "A calculation tool for players to optimise their decisions",
-    image: "/images/CarelessToolsDemo.gif",
+    image: "/images/WebtoolDemo.gif",
     tech: ["Userscript", "JavaScript"],
-    links: [{ label: "CarelessToolsDVI", href: "https://carelesstoolsdvi.carelesscapybara.workers.dev/" }],
+    links: [{ label: "Webtool", href: "https://carelesstoolsdvi.carelesscapybara.workers.dev/" }],
     sections: [
       {
         heading: "Introduction",
         paragraphs: [
           "Deep Vein Idle is an incremental RPG with various progression systems, character statistics and masteries. As players progress, keeping track of their character's development and understanding their available bonuses becomes increasingly important.",
           
-          "I developed Careless Tools, a companion utility that imports and organises player data, making it easier to review character progression and make informed decisions about gameplay. The tool is actively used by a community of approximately 30 players, with ongoing improvements driven by user feedback.",
+          "I developed a companion utility that imports and organises player data, making it easier to review character progression and make informed decisions about gameplay. The tool is actively used by a community of approximately 30 players, with ongoing improvements driven by user feedback.",
         ],
       },
       {
